@@ -31,5 +31,15 @@ namespace project_1.SushiBar
         {
 
         }
+
+        private void label14_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void basket_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
