@@ -1,0 +1,47 @@
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe.config
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.pdb
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csprojResolveAssemblyReference.cache
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Properties.Resources.resources
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.GenerateResource.Cache
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.exe
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.pdb
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Form2.resources
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Регистрация.resources
+E:\МиАПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Корзина.resources
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe.config
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.pdb
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.AssemblyReference.cache
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.exe.config
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.basket.resources
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Form2.resources
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.registration.resources
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Properties.Resources.resources
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.GenerateResource.cache
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.CoreCompileInputs.cache
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.exe
+C:\Users\зс\Desktop\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.pdb
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe.config
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.pdb
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.AssemblyReference.cache
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.exe.config
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.basket.resources
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Form2.resources
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.registration.resources
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Properties.Resources.resources
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.GenerateResource.cache
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.CoreCompileInputs.cache
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.exe
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.pdb
+D:\3 курс\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csprojResolveAssemblyReference.cache
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\bin\Debug\project-1.SushiBar.exe.config
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.exe
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.pdb
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csprojResolveAssemblyReference.cache
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.basket.resources
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Form2.resources
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.registration.resources
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project_1.SushiBar.Properties.Resources.resources
+E:\Модел и анализ ПО\project-1.SushiBar\project-1.SushiBar\obj\Debug\project-1.SushiBar.csproj.GenerateResource.Cache
